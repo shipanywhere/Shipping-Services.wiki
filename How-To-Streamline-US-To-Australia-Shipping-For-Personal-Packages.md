@@ -12,7 +12,7 @@
 <p style="text-align: justify;"><strong>4. Plan Ahead for Cost Savings</strong></p>
 <p style="text-align: justify;">Booking shipments in advance and choosing standard delivery options for non-urgent packages can save you money. Consolidating multiple items into one shipment is another effective way to reduce costs.</p>
 <p style="text-align: justify;"><strong>5. Use Tracking for Peace of Mind</strong></p>
-<p style="text-align: justify;">With real-time tracking available through companies like <a href="https://goo.gl/maps/dVVVSmdXtzT9GfFX7">Ship2Anywhere USA</a>, you can monitor the progress of your shipment from the USA to Australia. This ensures you stay informed and can address any potential issues quickly.</p>
+<p style="text-align: justify;">With real-time tracking available through companies like <a href="https://ship2anywhere.com.au/">Ship2Anywhere</a>, you can monitor the progress of your shipment from the USA to Australia. This ensures you stay informed and can address any potential issues quickly.</p>
 <p style="text-align: justify;"><strong>Why Choose Ship2Anywhere for US to Australia Shipping</strong></p>
 <p style="text-align: justify;">Ship2Anywhere stands out as a trusted name in the industry for both individuals and businesses. Their services include:</p>
 <ul style="text-align: justify;">

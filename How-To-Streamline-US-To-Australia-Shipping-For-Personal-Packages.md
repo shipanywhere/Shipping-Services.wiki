@@ -22,4 +22,4 @@
 </ul>
 <p style="text-align: justify;"><strong>Conclusion</strong></p>
 <p style="text-align: justify;">Streamlining US to Australia shipping for personal packages doesn’t have to be stressful. By choosing the right shipping partner, understanding customs requirements, and packaging your items properly, you can ensure a smooth process.</p>
-<p style="text-align: justify;">For reliable and efficient <strong>shipping USA to Australia</strong>, Ship2Anywhere offers the perfect blend of affordability and convenience. Visit <a title="ship2anywhere" href="https://share.google/vMAns4xjaAqRa5UR4" target="_blank">Ship 2 Anywhere</a> today to explore how they can make your international shipping journey seamless.</p>
+<p style="text-align: justify;">For reliable and efficient <strong>shipping USA to Australia</strong>, Ship2Anywhere offers the perfect blend of affordability and convenience. Visit <a title="ship2anywhere" href="https://maps.app.goo.gl/7KXXPWuDtBXt5ika8" target="_blank">Ship 2 Anywhere</a> today to explore how they can make your international shipping journey seamless.</p>
